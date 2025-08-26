@@ -24,4 +24,14 @@ L’objectif principal est **pédagogique** :permettre de comprendre le fonction
    - `ack_num` : numéro d’acquittement  
    - `flags` : indicateurs (SYN, ACK, FIN)  
    - `length` : longueur des données  
+
    - `data` : charge utile (max 512 octets)
+     
+   ---
+   
+   ## Documentation
+   - [manuel du linux man 7](https://man7.org/linux/man-pages/man2/socket.2.html)
+   - [developpez.com](https://broux.developpez.com/articles/c/sockets/)
+   - [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-network-stack)
+   - [chatgpt](chatgpt.com)
+   - Tutoriels Youtube sur les bases de la programmation en C.
